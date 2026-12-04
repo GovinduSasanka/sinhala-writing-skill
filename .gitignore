@@ -1,0 +1,8 @@
+# never publish: copyrighted third-party text kept only in the private copy
+sinhala-writing/references/corpus_book.md
+sinhala-writing/references/wiki/main.json
+sinhala-writing/references/wiki/rand.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
